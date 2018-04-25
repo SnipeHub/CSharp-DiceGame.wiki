@@ -12,6 +12,7 @@ Will be using this for brainstorming the issues and problems that will need to b
 
 ## Project Farkle!
 [Click for Game Rules!](https://www.pinterest.com.au/pin/417708934161245038/)
+[More detailed rules](http://www.farkle.biz/)
 
 * Will need arrays to store data, data of all dice, 12 in total, 6 for player one, and the other 6 for player 2. For now we will be focusing on only player 1.
 * Random Number generator and an array to store values.
